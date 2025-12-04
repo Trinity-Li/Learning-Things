@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "2734ef2d9e58365c",
+    "type": "split",
+    "children": [
+      {
+        "id": "b223a80591fce1ad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "085c24163e301cc8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Unitree G1/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bca15197976a5421",
+    "type": "split",
+    "children": [
+      {
+        "id": "1cf7013f7e36bce7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "add7829a7a59eec1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "be507e8a05615c69",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "困惑度",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "e85e9e124b82b95d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d8354d77700272d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "8a08f01eebc2dd64",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7bc4d50a64524d8e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "深度学习/大模型微调/大模型微调 Tips.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "大模型微调 Tips 的反向链接列表"
+            }
+          },
+          {
+            "id": "01f48e07d0c06e26",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "深度学习/大模型微调/大模型微调 Tips.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "大模型微调 Tips 的出链列表"
+            }
+          },
+          {
+            "id": "f4e6f2c87bd1f892",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "380f5cb3a454887f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Unitree G1/README.md",
+                "followCursor": false,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "README 的大纲"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 296.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false,
+      "random-note:开始漫游笔记": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false
+    }
+  },
+  "active": "085c24163e301cc8",
+  "lastOpenFiles": [
+    "Unitree G1/g1_ac.cpp",
+    "Unitree G1/新建 文本文档.txt",
+    "论文/数据筛选/ADO.md",
+    "深度学习/大模型微调/代码上手/Tips/PLL.md",
+    "深度学习/大模型微调/代码上手/Prompt Turning.md",
+    "大模型微调源代码/llm-action/blog/llm-compression/大模型量化技术原理：QoQ量化及QServe推理服务系统.md",
+    "论文/数据筛选/2024 CVPR.md",
+    "论文/数据筛选/ai导读.md",
+    "论文/数据筛选/[2024 CVPR]On_the_Diversity_and_Realism_of_Distilled_Dataset.pdf",
+    "论文/数据筛选/[2025 ICLR]Adaptive Data Optimization Dynamic Sample Selection with Scaling Laws.pdf",
+    "深度学习/大模型微调/大模型微调 Tips.md",
+    "深度学习/大模型微调/大模型微调.md",
+    "深度学习/鱼书/第八章.END.md",
+    "论文/数据筛选",
+    "论文/vit clip",
+    "深度学习/鱼书/第七章.md",
+    "深度学习/鱼书/《深度学习入门：基于Python的理论与实现》高清中文版 - 副本.pdf",
+    "深度学习/鱼书/第五章 反向传播.md",
+    "深度学习/鱼书/第六章.md",
+    "深度学习/鱼书/鱼书笔记1-4章Gemini Version.md",
+    "something else/共和国的历程 (北京大学马克思主义学会) (Z-Library).pdf",
+    "虚拟机vit微调/vision-transformers-cifar10/README.md",
+    "深度学习/大模型微调/代码上手/Tips",
+    "深度学习/大模型微调/代码上手",
+    "深度学习/鱼书/鱼书笔记GPT Version.md",
+    "深度学习/鱼书",
+    "大模型微调源代码/llm-action/llm-localization/README.md",
+    "大模型微调源代码/llm-action/llm-pipeline/REAEMD.md",
+    "大模型微调源代码/llm-action/ai-infra/网络/通信软件.md",
+    "大模型微调源代码/llm-action/ai-infra/网络/集合通信原语.md",
+    "大模型微调源代码/llm-action/ai-infra/网络/ringallreduce/All Gather 流程图.gif",
+    "大模型微调源代码/llm-action/ai-infra/存储/存储.md",
+    "深度学习/大模型微调/Part 1.md",
+    "Unitree G1/CRC32校验实现.md",
+    "第三章.md",
+    "论文/vit clip/论文总结.md",
+    "神人而图的圣遗物/电缆/RE-ADC/RE-0-2(Online TDR)-无人全天候电缆工况检测仪TDR方案讨论.md",
+    "神人而图的圣遗物/硬件/元件/电源/attachments/Pasted image 20251101005815.png",
+    "神人而图的圣遗物/attachments/1756971979161.jpg",
+    "神人而图的圣遗物/attachments/1756971970230.jpg",
+    "神人而图的圣遗物/attachments/1756971950816 1.jpg",
+    "神人而图的圣遗物/attachments/1756971961254.jpg",
+    "神人而图的圣遗物/attachments/1756971961254 1.jpg",
+    "神人而图的圣遗物/attachments/1756971942564 1.jpg",
+    "神人而图的圣遗物/attachments/1756971746103-723557395 1.jpg",
+    "神人而图的圣遗物/attachments/1756971750823--1544394281.jpg"
+  ]
+}

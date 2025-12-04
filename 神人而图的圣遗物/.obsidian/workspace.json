@@ -1,0 +1,278 @@
+{
+  "main": {
+    "id": "c471dc5f4a191198",
+    "type": "split",
+    "children": [
+      {
+        "id": "62938eede63b283d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fc51363cde2f8dec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "硬件/元件/电源/DCDC电源型号选型.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DCDC电源型号选型"
+            }
+          },
+          {
+            "id": "a94b4b922307c332",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "电缆/RE-ADC/RE-4-6-MCU测试板设计-6-LMH6518VGA.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "RE-4-6-MCU测试板设计-6-LMH6518VGA"
+            }
+          },
+          {
+            "id": "3b3a849b3f9a8c1b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "硬件/元件/电源/TPS82130-7A8300.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TPS82130-7A8300"
+            }
+          },
+          {
+            "id": "016d222d3bee329c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lab-BOM/电容电阻电感晶振.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "电容电阻电感晶振"
+            }
+          },
+          {
+            "id": "4a5bcf553b2abc54",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "软件/无线协议/MQTT 协议讲解.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MQTT 协议讲解"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5dfd9809a07ac598",
+    "type": "split",
+    "children": [
+      {
+        "id": "b6a8c7c0ab2d4342",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ec8ace28eb9eeced",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "81c691e992aaed0a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "f880ddf24543d21c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 375.5
+  },
+  "right": {
+    "id": "5d1f7c109f262bdd",
+    "type": "split",
+    "children": [
+      {
+        "id": "890649f24614262d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9909f3bdc3269e1e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "ARM-M32/STM32/电源引脚总结.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "电源引脚总结 的反向链接列表"
+            }
+          },
+          {
+            "id": "6d73c07f094cc14e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "eb00757dcbd4267d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "ebbdfb0398ab28f8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "软件/无线协议/MQTT 协议讲解.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "MQTT 协议讲解 的大纲"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 342.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "4a5bcf553b2abc54",
+  "lastOpenFiles": [
+    "Lab-BOM/电容电阻电感晶振.md",
+    "软件/无线协议/MQTT 协议讲解.md",
+    "硬件/元件/电源/TPS82130-7A8300.md",
+    "电机驱动-控制/FOC驱动/FOC算法.md",
+    "电机驱动-控制/FOC驱动/FOC驱动板.md",
+    "电机驱动-控制/未命名.md",
+    "电缆/项目Attention/未命名.md",
+    "软件/无线协议",
+    "软件",
+    "电缆/项目Attention/4G-DTU协议包.md",
+    "电缆/项目Attention/Auto量程.md",
+    "电缆/项目Attention/DCMI数据处理.md",
+    "硬件/电子常用单位换算表.md",
+    "硬件/JLC/测试点.md",
+    "无人机/探空火箭/未命名.md",
+    "电缆/项目Attention/FMC-FSMC并行数据采集.md",
+    "电缆/LK-模拟/LK-运放.md",
+    "电缆/RE-ADC/RE-4-16-MCU测试板设计-16-自动量程Auto-ranging设计.md",
+    "电缆/项目Attention",
+    "电缆/RE-ADC/RE-4-6-MCU测试板设计-6-LMH6518VGA.md",
+    "经费/2025-10-15/教师代付.md",
+    "经费/2025-11-3/未报销已开发票.md",
+    "经费/2025-11-3",
+    "经费/2025-10-15/attachments/1762142122544 1.jpg",
+    "经费/2025-10-15/attachments/1762142129636 1.jpg",
+    "经费/2025-10-15/attachments/Screenshot_2025-11-03-11-58-12-020_com.taobao.tao 1.jpg",
+    "经费/2025-10-15/attachments/Screenshot_2025-11-03-11-58-14-577_com.taobao.tao 1.jpg",
+    "经费/2025-10-15/attachments/1762142122544.jpg",
+    "经费/2025-10-15/attachments/1762142129636.jpg",
+    "经费/2025-10-15/attachments/Screenshot_2025-11-03-11-58-12-020_com.taobao.tao.jpg",
+    "经费/2025-10-15/attachments/Screenshot_2025-11-03-11-58-14-577_com.taobao.tao.jpg",
+    "经费/2025-9-7/未报销发票.md",
+    "ARM-M32/STM32/电源引脚总结.md",
+    "ARM-M32/STM32/OCTOSPIM（Octal SPI）.md",
+    "ARM-M32/STM32/USB OTG（On-The-Go）.md",
+    "ARM-M32/STM32/JTAG 和 SW（Serial Wire）.md",
+    "硬件/元件/电源/attachments/Pasted image 20251101010846.png",
+    "硬件/元件/电源/attachments/Pasted image 20251101005815.png",
+    "硬件/元件/电源/DCDC电源型号选型.md",
+    "硬件/元件/电源/attachments",
+    "硬件/元件/电源",
+    "电缆/RE-ADC/RE-4-2-MCU测试板设计-2电源树.md",
+    "硬件/元件",
+    "电缆/TDR/attachments",
+    "电缆/TDR",
+    "Lab-BOM/attachments",
+    "未命名.canvas",
+    "未命名 1.canvas"
+  ]
+}
