@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Unitree G1/README.md",
+                "file": "论文/数据筛选/论文阅读注意事项.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "论文阅读注意事项"
             }
           }
         ]
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Unitree G1/README.md",
+                "file": "论文/数据筛选/论文阅读注意事项.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "README 的大纲"
+              "title": "论文阅读注意事项 的大纲"
             }
           }
         ],
@@ -173,6 +173,8 @@
   },
   "active": "085c24163e301cc8",
   "lastOpenFiles": [
+    "Unitree G1/README.md",
+    "论文/数据筛选/论文阅读注意事项.md",
     "Unitree G1/g1_ac.cpp",
     "Unitree G1/新建 文本文档.txt",
     "论文/数据筛选/ADO.md",
@@ -198,7 +200,6 @@
     "深度学习/大模型微调/代码上手/Tips",
     "深度学习/大模型微调/代码上手",
     "深度学习/鱼书/鱼书笔记GPT Version.md",
-    "深度学习/鱼书",
     "大模型微调源代码/llm-action/llm-localization/README.md",
     "大模型微调源代码/llm-action/llm-pipeline/REAEMD.md",
     "大模型微调源代码/llm-action/ai-infra/网络/通信软件.md",
@@ -209,7 +210,6 @@
     "Unitree G1/CRC32校验实现.md",
     "第三章.md",
     "论文/vit clip/论文总结.md",
-    "神人而图的圣遗物/电缆/RE-ADC/RE-0-2(Online TDR)-无人全天候电缆工况检测仪TDR方案讨论.md",
     "神人而图的圣遗物/硬件/元件/电源/attachments/Pasted image 20251101005815.png",
     "神人而图的圣遗物/attachments/1756971979161.jpg",
     "神人而图的圣遗物/attachments/1756971970230.jpg",
